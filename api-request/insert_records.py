@@ -64,7 +64,7 @@ def insert_data(conn, data):
         print(f'Error inserting data: {e}')
         raise
 
-if __name__ == '__main__':
+def main():
     try:
         data = mock_fetch_data()
         connection = conn_details()
